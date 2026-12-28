@@ -1,7 +1,6 @@
 package com.wanderwildwood.kinokocho.ui
 
 import androidx.compose.material3.ExperimentalMaterial3Api
-import com.mudita.mmd.components.top_app_bar.TopAppBarMMD
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box

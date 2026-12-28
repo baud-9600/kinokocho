@@ -2,7 +2,6 @@ package com.wanderwildwood.kinokocho.ui
 
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.ExperimentalMaterial3Api
-import com.mudita.mmd.components.top_app_bar.TopAppBarMMD
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
