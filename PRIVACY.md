@@ -1,5 +1,7 @@
 # Privacy
 
+Last updated 29 December 2026.
+
 Mushroom Journal keeps your journal on your phone, and it cannot go online: it has no
 internet permission. Nothing leaves the phone unless you send it yourself, through the
 share sheet or a backup file you save.
@@ -162,3 +164,9 @@ Similar laws elsewhere, such as the CCPA in California, give you the right to kn
 
 Since Mushroom Journal keeps what it stores only on your phone, you can exercise most of these rights yourself: edit or delete a find in the app, keep a copy of everything from the Backup row under the journal title, clear the app's data in Android's settings, or uninstall the app, which deletes all of it. For anything you cannot do yourself, write to the address above.
 <!-- /shared-about privacy section -->
+
+<!-- shared-about legal section -->
+## Legal basis (EU / EEA and UK)
+
+The app gives the developer no personal data, so the developer needs no legal basis for it under the GDPR. What the app does on this phone, it does for you and for your own use.
+<!-- /shared-about legal section -->
