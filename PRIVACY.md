@@ -169,4 +169,8 @@ Since Mushroom Journal keeps what it stores only on your phone, you can exercise
 ## Legal basis (EU / EEA and UK)
 
 The app gives the developer no personal data, so the developer needs no legal basis for it under the GDPR. What the app does on this phone, it does for you and for your own use.
+
+## Dark mode
+
+When Home, the author's launcher, is on the phone, the app follows its dark mode switch. It asks Home only whether dark mode is on, and the answer stays on the phone.
 <!-- /shared-about legal section -->
